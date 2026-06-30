@@ -1,0 +1,1128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStrota | Elite Learning Paths & Internships</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap");
+
+      :root {
+        --primary: #3b82f6;
+        --accent: #8b5cf6;
+        --bg: #030712;
+      }
+
+      body {
+        background-color: var(--bg);
+        color: #f8fafc;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        overflow-x: hidden;
+      }
+
+      .blob {
+        position: fixed;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(
+          circle,
+          rgba(59, 130, 246, 0.15) 0%,
+          transparent 70%
+        );
+        border-radius: 50%;
+        z-index: -1;
+        filter: blur(60px);
+        animation: move 20s infinite alternate;
+      }
+
+      @media (min-width: 768px) {
+        .blob {
+          width: 500px;
+          height: 500px;
+          filter: blur(80px);
+        }
+      }
+
+      @keyframes move {
+        from {
+          transform: translate(-10%, -10%);
+        }
+        to {
+          transform: translate(20%, 20%);
+        }
+      }
+
+      .glass-card {
+        background: rgba(255, 255, 255, 0.01);
+        backdrop-filter: blur(20px);
+        border: 2px solid rgba(200, 139, 18, 0.3);
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .glass-card:hover {
+        transform: translateY(-8px) scale(1.01);
+        border-color: rgba(59, 130, 246, 0.8);
+        background: rgba(255, 255, 255, 0.05);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+      }
+
+      .skill-bar {
+        height: 4px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 2px;
+        margin-top: 8px;
+      }
+
+      .skill-progress {
+        height: 100%;
+        border-radius: 2px;
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+      }
+
+      .floating-icon {
+        animation: float 3s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-5px);
+        }
+      }
+    </style>
+  </head>
+  <body class="py-8 md:py-12 px-4 sm:px-6 max-w-full box-border">
+    <div class="blob" style="top: -5%; left: -5%"></div>
+    <div
+      class="blob"
+      style="
+        bottom: -5%;
+        right: -5%;
+        animation-delay: -5s;
+        background: radial-gradient(
+          circle,
+          rgba(139, 92, 246, 0.15) 0%,
+          transparent 70%
+        );
+      "
+    ></div>
+
+    <div class="max-w-7xl mx-auto w-full">
+      <header class="text-center mb-12 md:mb-20">
+        <div class="flex justify-center mb-6 md:mb-8">
+          <div class="p-2 md:p-4 shadow-2xl">
+            <img
+              src="images/logo.png"
+              alt="TechStrota Logo"
+              class="h-10 sm:h-12 md:h-16 w-auto filter drop-shadow-[0_0_8px_rgba(59,130,246,0.5)]"
+            />
+          </div>
+        </div>
+        <div
+          class="inline-block px-3 py-1 mb-4 md:mb-6 rounded-full border border-blue-500/30 bg-blue-500/10 text-blue-400 text-[10px] sm:text-xs font-bold uppercase tracking-widest"
+        >
+          <i class="fas fa-rocket mr-2"></i> TechStrota 2026
+        </div>
+        <h1
+          class="text-4xl sm:text-5xl md:text-7xl font-extrabold mb-4 md:mb-6 tracking-tighter leading-tight"
+        >
+          Future-Proof
+          <span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500"
+            >Skills.</span
+          >
+        </h1>
+        <p
+          class="text-slate-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto px-2"
+        >
+          Master modern web, mobile development, and digital growth strategy
+          through our comprehensive, project-driven curriculums.
+        </p>
+        <p
+          class="mt-4 text-blue-400 font-bold text-lg sm:text-xl md:text-2xl tracking-tight px-2"
+        >
+          "Start From Scratch.
+          <span
+            class="text-white underline decoration-blue-500 decoration-2 md:decoration-4 underline-offset-4 md:underline-offset-8 block sm:inline mt-1 sm:mt-0"
+            >Build Like a Pro.</span
+          >"
+        </p>
+      </header>
+
+      <div
+        class="max-w-4xl mx-auto mb-16 md:mb-20 p-6 sm:p-8 md:p-10 glass-card rounded-2xl sm:rounded-[2rem] border-amber-500 text-center"
+      >
+        <h2
+          class="text-xl md:text-2xl font-bold mb-4 text-blue-400 uppercase tracking-widest"
+        >
+          Our Mission
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed italic">
+          "At TechStrota, our goal is to bridge the gap between academic
+          learning and industry demands. We don't just teach code; we build
+          developers. By integrating 3D UI trends, SaaS architecture, and
+          real-world client handling into our curriculum, we ensure our students
+          are ready for the global IT market from day one."
+        </p>
+        <div
+          class="flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-8 mt-8 border-t border-white/5 pt-6 sm:border-none sm:pt-0"
+        >
+          <div class="w-full sm:w-auto">
+            <p class="text-xl sm:text-2xl font-extrabold text-white">100%</p>
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider mt-0.5"
+            >
+              Practical
+            </p>
+          </div>
+          <div
+            class="w-full sm:w-auto border-y sm:border-y-0 sm:border-x border-white/10 py-3 sm:py-0 sm:px-8"
+          >
+            <p class="text-xl sm:text-2xl font-extrabold text-white">Live</p>
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider mt-0.5"
+            >
+              Projects
+            </p>
+          </div>
+          <div class="w-full sm:w-auto">
+            <p class="text-xl sm:text-2xl font-extrabold text-white">Direct</p>
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider mt-0.5"
+            >
+              Mentorship
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mb-10 md:mb-16 px-2">
+        <p
+          class="text-[9px] sm:text-[10px] text-blue-500 font-black uppercase tracking-[0.25em] mb-2 md:mb-3"
+        >
+          From Foundations to Mastery
+        </p>
+        <h2
+          class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 md:mb-6 tracking-tighter"
+        >
+          Explore Our
+          <span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-[#FFC933] to-[#2AB4F4]"
+            >Development Paths</span
+          >
+        </h2>
+        <p
+          class="text-slate-400 max-w-2xl mx-auto text-xs sm:text-sm md:text-base leading-relaxed"
+        >
+          Select a curriculum designed by industry experts. Our project-first
+          approach ensures you're ready for the real-world IT ecosystem.
+        </p>
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-16 md:mb-20"
+      >
+        <div
+          class="glass-card rounded-2xl sm:rounded-[2rem] p-6 sm:p-8 flex flex-col border-amber-500/40"
+        >
+          <div
+            class="flex flex-wrap justify-between items-start gap-2 mb-6 md:mb-8"
+          >
+            <div>
+              <span
+                class="text-blue-400 font-bold text-xs tracking-widest uppercase"
+                >Beginner</span
+              >
+              <h2 class="text-2xl sm:text-3xl font-bold mt-0.5">3 Months</h2>
+            </div>
+            <span
+              class="text-lg sm:text-xl font-bold bg-white/5 px-2.5 py-1 rounded-lg"
+              >₹20k</span
+            >
+          </div>
+          <div class="mb-6">
+            <p class="text-[10px] uppercase text-slate-500 font-bold mb-2">
+              Mastery Level
+            </p>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 35%"></div>
+            </div>
+          </div>
+          <ul class="space-y-3.5 flex-grow text-xs sm:text-sm text-slate-300">
+            <li class="flex items-center gap-3">
+              <i class="fas fa-code text-blue-500 w-4 text-center"></i> HTML /
+              CSS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-bold text-blue-500 w-4 text-center"></i>
+              JavaScript
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-react text-blue-500 w-4 text-center"></i> React
+              JS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-github text-blue-500 w-4 text-center"></i> GitHub
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-layer-group text-blue-500 w-4 text-center"></i>
+              Bootstrap
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-wind text-blue-500 w-4 text-center"></i> Tailwind
+              CSS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-film text-blue-500 w-4 text-center"></i> Framer
+              Motion
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-mobile-alt text-blue-500 w-4 text-center"></i>
+              React Native (Opt.)
+            </li>
+            <li class="flex items-center gap-3">
+              <i
+                class="fas fa-cloud-upload-alt text-blue-500 w-4 text-center"
+              ></i>
+              Deployment
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-user-tie text-blue-500 w-4 text-center"></i>
+              Client Handling
+            </li>
+          </ul>
+          <div
+            class="mt-8 p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/5 text-center"
+          >
+            <p
+              class="text-[10px] font-bold text-slate-500 mb-2 uppercase tracking-widest"
+            >
+              Deliverables
+            </p>
+            <span
+              class="inline-block px-3 py-1 rounded-md bg-blue-500/20 text-blue-400 text-xs font-bold"
+              >1 Separate Project</span
+            >
+            <p class="text-[10px] text-slate-500 mt-2 italic">
+              Includes: React
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="glass-card rounded-2xl sm:rounded-[2rem] p-6 sm:p-8 flex flex-col border-amber-500/40"
+        >
+          <div
+            class="flex flex-wrap justify-between items-start gap-2 mb-6 md:mb-8"
+          >
+            <div>
+              <span
+                class="text-blue-400 font-bold text-xs tracking-widest uppercase"
+                >Intermediate</span
+              >
+              <h2 class="text-2xl sm:text-3xl font-bold mt-0.5">4 Months</h2>
+            </div>
+            <span
+              class="text-lg sm:text-xl font-bold bg-white/5 px-2.5 py-1 rounded-lg"
+              >₹25k</span
+            >
+          </div>
+          <div class="mb-6">
+            <p class="text-[10px] uppercase text-slate-500 font-bold mb-2">
+              Mastery Level
+            </p>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 55%"></div>
+            </div>
+          </div>
+          <ul class="space-y-3.5 flex-grow text-xs sm:text-sm text-slate-300">
+            <li class="flex items-center gap-3">
+              <i class="fas fa-desktop text-blue-500 w-4 text-center"></i> HTML
+              / Modern CSS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-bold text-blue-500 w-4 text-center"></i>
+              JavaScript
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-react text-blue-500 w-4 text-center"></i> React
+              JS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-github text-blue-500 w-4 text-center"></i> GitHub
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-layer-group text-blue-500 w-4 text-center"></i>
+              Bootstrap & Tailwind
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-film text-blue-500 w-4 text-center"></i> Framer
+              Motion
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-forward text-blue-500 w-4 text-center"></i>
+              Next.js
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-mobile-alt text-blue-500 w-4 text-center"></i>
+              React Native (Core)
+            </li>
+            <li class="flex items-center gap-3">
+              <i
+                class="fas fa-cloud-upload-alt text-blue-500 w-4 text-center"
+              ></i>
+              Deployment
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-user-check text-blue-500 w-4 text-center"></i>
+              Client Handling
+            </li>
+          </ul>
+          <div
+            class="mt-8 p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/5 text-center"
+          >
+            <p
+              class="text-[10px] font-bold text-slate-500 mb-2 uppercase tracking-widest"
+            >
+              Deliverables
+            </p>
+            <span
+              class="inline-block px-3 py-1 rounded-md bg-blue-500/20 text-blue-400 text-xs font-bold"
+              >2 Separate Projects</span
+            >
+            <p class="text-[10px] text-slate-500 mt-2 italic">
+              Includes: React, Next
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="glass-card rounded-2xl sm:rounded-[2rem] p-6 sm:p-8 flex flex-col border-purple-500/40"
+        >
+          <div
+            class="flex flex-wrap justify-between items-start gap-2 mb-6 md:mb-8"
+          >
+            <div>
+              <span
+                class="text-purple-400 font-bold text-xs tracking-widest uppercase"
+                >Advanced</span
+              >
+              <h2 class="text-2xl sm:text-3xl font-bold mt-0.5">6 Months</h2>
+            </div>
+            <span
+              class="text-lg sm:text-xl font-bold bg-white/5 px-2.5 py-1 rounded-lg"
+              >₹35k</span
+            >
+          </div>
+          <div class="mb-6">
+            <p class="text-[10px] uppercase text-slate-500 font-bold mb-2">
+              Mastery Level
+            </p>
+            <div class="skill-bar">
+              <div
+                class="skill-progress"
+                style="
+                  width: 80%;
+                  background: linear-gradient(90deg, #8b5cf6, #d946ef);
+                "
+              ></div>
+            </div>
+          </div>
+          <ul class="space-y-3.5 flex-grow text-xs sm:text-sm text-slate-300">
+            <li class="flex items-center gap-3">
+              <i class="fas fa-code text-blue-500 w-4 text-center"></i> HTML /
+              Modern CSS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-bold text-blue-500 w-4 text-center"></i>
+              JavaScript
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-react text-blue-500 w-4 text-center"></i> React
+              JS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-github text-blue-500 w-4 text-center"></i> GitHub
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-layer-group text-blue-500 w-4 text-center"></i>
+              Bootstrap & Tailwind
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-film text-blue-500 w-4 text-center"></i> Framer
+              Motion
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-forward text-blue-500 w-4 text-center"></i>
+              Next.js
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-server text-blue-500 w-4 text-center"></i>
+              Laravel & Filament
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-mobile text-blue-500 w-4 text-center"></i> React
+              Native
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-upload text-blue-500 w-4 text-center"></i>
+              Deployment
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-handshake text-blue-500 w-4 text-center"></i>
+              Client Handling
+            </li>
+          </ul>
+          <div
+            class="mt-8 p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/5 text-center"
+          >
+            <p
+              class="text-[10px] font-bold text-slate-500 mb-2 uppercase tracking-widest"
+            >
+              Deliverables
+            </p>
+            <div class="flex flex-col gap-1.5 justify-center items-center">
+              <span
+                class="px-3 py-1 rounded-md bg-blue-500/20 text-blue-400 text-xs font-bold w-full max-w-[160px]"
+                >3 Separate Projects</span
+              >
+              <span
+                class="px-3 py-1 rounded-md bg-green-500/20 text-green-400 text-xs font-bold w-full max-w-[160px]"
+                >1 Live Project</span
+              >
+            </div>
+            <p class="text-[10px] text-slate-500 mt-2 italic">
+              Includes: React, Next, Laravel, Filament
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="glass-card rounded-2xl sm:rounded-[2rem] p-6 sm:p-8 flex flex-col border-indigo-500/50"
+        >
+          <div
+            class="flex flex-wrap justify-between items-start gap-2 mb-6 md:mb-8"
+          >
+            <div>
+              <span
+                class="text-indigo-400 font-bold text-xs tracking-widest uppercase"
+                >Professional</span
+              >
+              <h2 class="text-2xl sm:text-3xl font-bold mt-0.5">12 Months</h2>
+            </div>
+            <span
+              class="text-lg sm:text-xl font-bold bg-white/5 px-2.5 py-1 rounded-lg"
+              >₹60k</span
+            >
+          </div>
+          <div class="mb-6">
+            <p class="text-[10px] uppercase text-slate-500 font-bold mb-2">
+              Mastery Level
+            </p>
+            <div class="skill-bar">
+              <div
+                class="skill-progress"
+                style="
+                  width: 100%;
+                  background: linear-gradient(90deg, #ffffff, #8b5cf6);
+                "
+              ></div>
+            </div>
+          </div>
+          <ul class="space-y-3.5 flex-grow text-xs sm:text-sm text-slate-300">
+            <li class="flex items-center gap-3">
+              <i class="fas fa-code text-blue-500 w-4 text-center"></i> HTML /
+              Modern CSS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-bold text-blue-500 w-4 text-center"></i>
+              JavaScript
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-react text-blue-500 w-4 text-center"></i> React
+              JS
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fab fa-github text-blue-500 w-4 text-center"></i> GitHub
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-pen-nib text-blue-500 w-4 text-center"></i>
+              Bootstrap & Tailwind
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-film text-blue-500 w-4 text-center"></i> Framer
+              Motion
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-search text-blue-500 w-4 text-center"></i>
+              Next.js (SEO Keys)
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-database text-blue-500 w-4 text-center"></i>
+              Laravel & Filament
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-mobile-alt text-blue-500 w-4 text-center"></i>
+              Flutter
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-tablet-alt text-blue-500 w-4 text-center"></i>
+              React Native
+            </li>
+            <li class="flex items-center gap-3">
+              <i
+                class="fas fa-cloud-upload-alt text-blue-500 w-4 text-center"
+              ></i>
+              Deployment
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fas fa-handshake text-blue-500 w-4 text-center"></i>
+              Client Handling
+            </li>
+          </ul>
+          <div
+            class="mt-8 p-4 rounded-xl sm:rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-center"
+          >
+            <p
+              class="text-[10px] font-bold text-slate-500 mb-2 uppercase tracking-widest"
+            >
+              Deliverables
+            </p>
+            <div class="flex flex-col gap-1.5 justify-center items-center">
+              <span
+                class="px-3 py-1 rounded-md bg-blue-500/40 text-white text-xs font-bold w-full max-w-[160px]"
+                >4 Separate Projects</span
+              >
+              <span
+                class="px-3 py-1 rounded-md bg-green-500/20 text-green-400 text-xs font-bold w-full max-w-[160px]"
+                >2 Live Projects</span
+              >
+            </div>
+            <p class="text-[10px] text-slate-500 mt-2 italic">
+              Includes: React, Next, Filament, App Dev
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="glass-card rounded-xl sm:rounded-[2.5rem] p-4 sm:p-6 md:p-8 flex flex-col border-blue-500/40 bg-gradient-to-br from-blue-950/10 to-transparent mb-12 md:mb-16"
+      >
+        <div
+          class="flex flex-col sm:flex-row justify-between items-start gap-4 mb-6"
+        >
+          <div>
+            <div
+              class="inline-block px-3 py-1 mb-2 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[10px] font-bold uppercase tracking-wider"
+            >
+              Select Internship Track
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-bold text-white">
+              Industrial Internship
+            </h3>
+          </div>
+          <span
+            class="text-xs font-black text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md uppercase tracking-tight self-start sm:self-center"
+          >
+            Project-Based
+          </span>
+        </div>
+
+        <p
+          class="text-[10px] uppercase text-slate-500 font-bold mb-3 tracking-widest"
+        >
+          Select Track Duration & Fees
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+          <div
+            class="p-4 rounded-xl bg-white/5 border border-white/10 text-center hover:border-blue-500/40 transition-colors"
+          >
+            <p
+              class="text-[10px] font-bold text-blue-400 uppercase tracking-wider"
+            >
+              1 Month
+            </p>
+            <p class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">
+              ₹3,800
+            </p>
+            <p class="text-[9px] text-slate-500 font-semibold mt-1">
+              ₹3,000 fee + ₹800 reg.
+            </p>
+          </div>
+          <div
+            class="p-4 rounded-xl bg-white/5 border border-white/10 text-center hover:border-blue-500/40 transition-colors"
+          >
+            <p
+              class="text-[10px] font-bold text-blue-400 uppercase tracking-wider"
+            >
+              3 Months
+            </p>
+            <p class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">
+              ₹10,800
+            </p>
+            <p class="text-[9px] text-slate-500 font-semibold mt-1">
+              ₹10,000 fee + ₹800 reg.
+            </p>
+          </div>
+          <div
+            class="p-4 rounded-xl bg-white/5 border border-white/10 text-center hover:border-blue-500/40 transition-colors"
+          >
+            <p
+              class="text-[10px] font-bold text-blue-400 uppercase tracking-wider"
+            >
+              4 Months
+            </p>
+            <p class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">
+              ₹13,800
+            </p>
+            <p class="text-[9px] text-slate-500 font-semibold mt-1">
+              ₹13,000 fee + ₹800 reg.
+            </p>
+          </div>
+          <div
+            class="p-4 rounded-xl bg-blue-500/10 border border-blue-500/30 text-center hover:border-blue-500/60 transition-colors"
+          >
+            <p
+              class="text-[10px] font-bold text-emerald-400 uppercase tracking-wider"
+            >
+              6 Months
+            </p>
+            <p class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">
+              ₹17,800
+            </p>
+            <p class="text-[9px] text-slate-400 font-semibold mt-1">
+              ₹17,000 fee + ₹800 reg.
+            </p>
+          </div>
+        </div>
+
+        <div class="mb-6">
+          <p class="text-[10px] uppercase text-slate-500 font-bold mb-2">
+            WHAT MAKES US DIFFERENT
+          </p>
+          <div class="skill-bar">
+            <div
+              class="skill-progress"
+              style="
+                width: 95%;
+                background: linear-gradient(90deg, #3b82f6, #10b981);
+              "
+            ></div>
+          </div>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-300"
+        >
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <i
+                class="fas fa-graduation-cap text-blue-400 w-5 mt-0.5 shrink-0"
+              ></i>
+              <span>Zero to Advanced: No Prior Coding Experience Needed</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i
+                class="fas fa-laptop-code text-blue-400 w-5 mt-0.5 shrink-0"
+              ></i>
+              <span>Master High-End UI/UX Design & Pixel-Perfect Layouts</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fas fa-layer-group text-blue-400 w-5"></i>
+              <span>Modern Stack Mastery (React, Next.js, Laravel)</span>
+            </li>
+          </ul>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <i class="fab fa-github text-blue-400 w-5 mt-0.5 shrink-0"></i>
+              <span
+                >Industry-Standard Version Control & Team Git Workflows</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <i
+                class="fas fa-project-diagram text-blue-400 w-5 mt-0.5 shrink-0"
+              ></i>
+              <span>Debugging & Real-World Problem Solving</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fas fa-shield-alt text-blue-400 w-5"></i>
+              <span>Learn Writing Secure, Production-Ready Code</span>
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="mt-8 p-4 md:p-5 rounded-xl sm:rounded-2xl bg-blue-500/5 border border-blue-500/10 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <div class="text-center md:text-left">
+            <p
+              class="text-xs font-bold text-blue-400 uppercase tracking-widest"
+            >
+              Live Experience Deployment
+            </p>
+            <p class="text-[11px] text-slate-400 mt-0.5">
+              Deployment Credits + Corporate Recommendation Letter
+            </p>
+          </div>
+          <span
+            class="px-4 py-1.5 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-wider"
+          >
+            Apply via Interview
+          </span>
+        </div>
+      </div>
+
+      <div class="mb-16 md:mb-24">
+        <div
+          class="glass-card rounded-2xl sm:rounded-[2.5rem] p-6 sm:p-8 md:p-10 flex flex-col border-purple-500/40"
+        >
+          <div
+            class="flex flex-col sm:flex-row justify-between items-start gap-4 mb-6 md:mb-8"
+          >
+            <div>
+              <div class="flex flex-wrap gap-2 items-center mb-2">
+                <span
+                  class="inline-block px-3 py-1 rounded-md bg-purple-500/10 border border-purple-500/20 text-purple-400 text-[10px] font-bold uppercase tracking-wider"
+                >
+                  Digital Growth
+                </span>
+                <span
+                  class="inline-block px-3 py-1 rounded-md bg-amber-500/10 border border-amber-500/20 text-amber-400 text-[10px] font-bold uppercase tracking-wider"
+                >
+                  <i class="far fa-clock mr-1"></i> Daily 3 Hours (Sat/Sun Off)
+                </span>
+              </div>
+              <h3 class="text-2xl sm:text-3xl font-bold text-white">
+                Social Media Mastery
+              </h3>
+              <p class="text-slate-400 text-xs mt-1">
+                Advanced Frameworks, Platform Algorithms & AI Engine Mechanics
+              </p>
+            </div>
+            <div class="text-left sm:text-right shrink-0">
+              <span class="text-2xl sm:text-3xl font-black text-white block"
+                >₹18,000</span
+              >
+              <span
+                class="text-purple-400 text-xs font-bold uppercase tracking-wider"
+                >3 Months Course</span
+              >
+            </div>
+          </div>
+
+          <div class="mb-6">
+            <p class="text-[10px] uppercase text-slate-500 font-bold mb-2">
+              Campaign Ready Progress
+            </p>
+            <div class="skill-bar">
+              <div
+                class="skill-progress"
+                style="
+                  width: 75%;
+                  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+                "
+              ></div>
+            </div>
+          </div>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3 text-xs sm:text-sm text-slate-300"
+          >
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <i class="fas fa-bullhorn text-purple-400 w-4 text-center"></i>
+                What is Social Media
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fab fa-instagram text-purple-400 w-4 text-center"></i>
+                Instagram Optimization
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fab fa-facebook text-purple-400 w-4 text-center"></i>
+                Facebook Dynamics
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fas fa-briefcase text-purple-400 w-4 text-center"></i>
+                Meta Business Suite
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fab fa-linkedin text-purple-400 w-4 text-center"></i>
+                LinkedIn Branding
+              </li>
+            </ul>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <i class="fab fa-youtube text-purple-400 w-4 text-center"></i>
+                Thumbnail Setup & Upload
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fas fa-robot text-purple-400 w-4 text-center"></i>
+                ChatGPT & Claude Engines
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fas fa-video text-purple-400 w-4 text-center"></i>
+                Gemini Videos
+              </li>
+              <li class="flex items-center gap-3">
+                <i
+                  class="fas fa-project-diagram text-purple-400 w-4 text-center"
+                ></i>
+                Google Flow Videos
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fas fa-magic text-purple-400 w-4 text-center"></i> AI
+                Video Architectures
+              </li>
+            </ul>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <i class="fas fa-palette text-purple-400 w-4 text-center"></i>
+                Canva Layout Design
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fas fa-pen-fancy text-purple-400 w-4 text-center"></i>
+                Content Creation Engine
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fas fa-film text-purple-400 w-4 text-center"></i>
+                Reels Strategy & Growth
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fas fa-cubes text-purple-400 w-4 text-center"></i> AI
+                Tools Pipeline
+              </li>
+              <li class="flex items-center gap-3">
+                <i
+                  class="fas fa-search-dollar text-purple-400 w-4 text-center"
+                ></i>
+                Client Finding Ecosystems
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="mt-8 p-4 md:p-5 rounded-xl sm:rounded-2xl bg-purple-500/5 border border-purple-500/10 flex flex-col md:flex-row justify-between items-center gap-4"
+          >
+            <div class="text-center md:text-left">
+              <p
+                class="text-xs font-bold text-purple-400 uppercase tracking-widest"
+              >
+                Live Portfolio Artifacts
+              </p>
+              <p class="text-[11px] text-slate-400 mt-0.5">
+                3 Real Strategy Campaigns + Budget Auditing
+              </p>
+            </div>
+            <span
+              class="px-4 py-1.5 rounded-full bg-purple-500/20 text-purple-300 text-xs font-bold uppercase tracking-wider"
+            >
+              Certification Included
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-16 md:mb-24">
+        <div class="text-center mb-10 px-2">
+          <h2
+            class="text-2xl sm:text-3xl font-extrabold text-white mb-3 tracking-tight"
+          >
+            Beyond Just Learning
+          </h2>
+          <p class="text-slate-400 text-xs sm:text-sm max-w-xl mx-auto">
+            Every course at TechStrota comes with a premium ecosystem designed
+            to turn you into a professional.
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 items-stretch"
+        >
+          <div
+            class="p-6 sm:p-8 glass-card rounded-2xl sm:rounded-[2.5rem] border-blue-500/30 text-center group"
+          >
+            <div
+              class="w-14 h-14 bg-blue-600/10 rounded-xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform"
+            >
+              <i class="fas fa-certificate text-xl text-blue-400"></i>
+            </div>
+            <h4 class="text-base sm:text-lg font-bold text-white mb-2">
+              Official Certification
+            </h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Recognized industry certification from TechStrota IT Solutions to
+              boost your CV.
+            </p>
+          </div>
+          <div
+            class="p-6 sm:p-8 glass-card rounded-2xl sm:rounded-[2.5rem] border-blue-500/30 text-center group"
+          >
+            <div
+              class="w-14 h-14 bg-blue-600/10 rounded-xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform"
+            >
+              <i class="fas fa-headset text-xl text-blue-400"></i>
+            </div>
+            <h4 class="text-base sm:text-lg font-bold text-white mb-2">
+              1-on-1 Mentorship
+            </h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Direct access to lead developers for code reviews and career
+              guidance.
+            </p>
+          </div>
+          <div
+            class="p-6 sm:p-8 glass-card rounded-2xl sm:rounded-[2.5rem] border-blue-500/30 text-center group"
+          >
+            <div
+              class="w-14 h-14 bg-blue-600/10 rounded-xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform"
+            >
+              <i class="fas fa-project-diagram text-xl text-blue-400"></i>
+            </div>
+            <h4 class="text-base sm:text-lg font-bold text-white mb-2">
+              Live Industry Projects
+            </h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Work on real SaaS products being built for global clients in our
+              hub.
+            </p>
+          </div>
+          <div
+            class="p-6 sm:p-8 glass-card rounded-2xl sm:rounded-[2.5rem] border-blue-500/30 text-center group"
+          >
+            <div
+              class="w-14 h-14 bg-blue-600/10 rounded-xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform"
+            >
+              <i class="fas fa-box-open text-xl text-blue-400"></i>
+            </div>
+            <h4 class="text-base sm:text-lg font-bold text-white mb-2">
+              Professional Kit
+            </h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Get our exclusive TechStrota Dev Kit: T-shirt and mouse pad
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="relative overflow-hidden rounded-2xl sm:rounded-[3rem] border border-blue-500/60 bg-gradient-to-br from-blue-600/10 to-purple-600/10 p-6 sm:p-10 md:p-16"
+      >
+        <div
+          class="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-blue-500/20 blur-[80px]"
+        ></div>
+        <div
+          class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center relative z-10"
+        >
+          <div>
+            <h3
+              class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 md:mb-6 tracking-tighter text-white leading-tight"
+            >
+              Ready to Join the <br />
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-[#FFC933] to-[#2AB4F4]"
+                >TechStrota Hub?</span
+              >
+            </h3>
+            <p
+              class="text-slate-300 text-sm sm:text-base md:text-lg mb-4 lg:mb-0 leading-relaxed"
+            >
+              Don't just watch the future happen—build it. Join our next batch
+              in Alkapuri and transform from a student into an industry-ready
+              engineer or digital strategist.
+            </p>
+          </div>
+
+          <div
+            class="glass-card rounded-2xl sm:rounded-[2.5rem] p-6 sm:p-8 border-white/50"
+          >
+            <h4 class="text-lg font-bold mb-4 sm:mb-6 text-blue-400">
+              Visit Our Training Hub
+            </h4>
+            <ul class="space-y-4 sm:space-y-6">
+              <li class="flex items-start gap-4">
+                <div
+                  class="w-9 h-9 rounded-lg bg-blue-500/10 flex items-center justify-center shrink-0 text-xs sm:text-sm"
+                >
+                  <i class="fas fa-map-marker-alt text-blue-500"></i>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-300 leading-snug">
+                  503, Sterling Centre, R C Dutt Road, <br />
+                  near Fairfield Hotel, Alkapuri, <br />
+                  Vadodara - 390007
+                </p>
+              </li>
+              <li class="flex items-center gap-4">
+                <div
+                  class="w-9 h-9 rounded-lg bg-blue-500/10 flex items-center justify-center shrink-0 text-xs sm:text-sm"
+                >
+                  <i class="fas fa-phone-alt text-blue-500"></i>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-300 font-bold">
+                  +91 81288 40055
+                </p>
+              </li>
+              <li class="flex items-center gap-4">
+                <div
+                  class="w-9 h-9 rounded-lg bg-blue-500/10 flex items-center justify-center shrink-0 text-xs sm:text-sm"
+                >
+                  <i class="fas fa-envelope text-blue-500"></i>
+                </div>
+                <p
+                  class="text-xs sm:text-sm text-slate-300 font-bold break-all"
+                >
+                  techstrota@gmail.com
+                </p>
+              </li>
+            </ul>
+
+            <div
+              class="mt-6 sm:mt-8 pt-6 border-t border-white/5 flex items-center gap-4"
+            >
+              <div
+                class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-xs"
+              >
+                <i class="fas fa-laptop-code text-blue-500/50"></i>
+              </div>
+              <div>
+                <p
+                  class="text-[10px] text-slate-500 font-bold uppercase tracking-wider"
+                >
+                  Lead Mentor
+                </p>
+                <p class="text-xs sm:text-sm text-white font-bold">
+                  TechStrota Expert Team
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer
+        class="mt-16 md:mt-20 text-center border-t border-white/10 pt-8 pb-4"
+      >
+        <p class="text-slate-500 text-xs sm:text-sm font-bold m-0">
+          © 2026
+          <a
+            href="https://www.techstrota.com"
+            target="_blank"
+            class="text-[#2AB4F4] hover:underline transition-colors"
+            >TechStrota</a
+          >. All rights reserved.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
